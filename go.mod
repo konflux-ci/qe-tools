@@ -24,7 +24,7 @@ require (
 	golang.org/x/tools v0.30.0
 	google.golang.org/api v0.164.0
 	honnef.co/go/tools v0.4.7
-	k8s.io/api v0.27.4
+	k8s.io/api v0.37.4
 	k8s.io/klog/v2 v2.120.1
 	k8s.io/test-infra v0.0.0-20231026093210-34e553baa873
 	mvdan.cc/gofumpt v0.6.0
