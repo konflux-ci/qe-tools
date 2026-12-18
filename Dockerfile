@@ -13,7 +13,7 @@ COPY cmd/ cmd/
 
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -a -o qe-tools main.go
 
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.8-1780378819@sha256:2a7e516b217a8e9d18021f40a061f22274d6d677d11e3e368a672827e149050d
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1797496055@sha256:008b61b0de0625f634772628dffce051a20de5eeb00c71f316bf8824c5e7c3c9
 
 LABEL konflux.additional-tags="latest"
 
