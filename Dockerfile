@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/go-toolset:9.8-1780373831@sha256:bed6eea46459b3afbe9c46de513172ab08001a8a846ad29c0d7b124d6f81eeba AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1798007849@sha256:3b527fdeba22685365f42c5f7bda00efd0577cb87fd8b2969fbeb143e479b6b1 AS builder
 
 COPY go.mod go.mod
 COPY go.sum go.sum
